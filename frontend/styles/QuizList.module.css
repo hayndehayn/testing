@@ -1,0 +1,107 @@
+.page {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 48px 24px 72px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.kicker {
+  font-size: 12px;
+  color: var(--ink-muted);
+  margin: 0 0 12px;
+}
+
+.title {
+  margin: 0 0 10px;
+  font-size: clamp(1.8rem, 2.8vw, 2.4rem);
+}
+
+.subhead {
+  margin: 0;
+  color: var(--ink-muted);
+}
+
+.primaryButton {
+  padding: 10px 16px;
+  border-radius: 4px;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 600;
+}
+
+.list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 12px;
+}
+
+.card {
+  background: var(--surface);
+  border-radius: var(--radius);
+  padding: 16px;
+  border: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  justify-content: space-between;
+}
+
+.cardLink {
+  display: block;
+}
+
+.cardHeader {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.cardHeader h2 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.cardHeader span {
+  color: var(--ink-muted);
+}
+
+.cardFooter {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.deleteButton {
+  padding: 6px 10px;
+  border-radius: 4px;
+  border: 1px solid #e0b4b4;
+  background: #fdecec;
+  color: #7f1d1d;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.empty {
+  background: var(--surface);
+  border-radius: var(--radius);
+  padding: 20px;
+  text-align: center;
+  border: 1px solid var(--border);
+}
+
+.error {
+  padding: 10px 12px;
+  border-radius: 4px;
+  background: #fdecec;
+  color: #7f1d1d;
+  font-weight: 600;
+}
